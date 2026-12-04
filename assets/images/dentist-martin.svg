@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Ilustración del Dr. Martín Quispe">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4ECF6"/><stop offset="1" stop-color="#B7C7DB"/></linearGradient></defs>
+  <rect width="200" height="200" fill="url(#bg)"/>
+  <path d="M30 200c4-36 30-56 70-56s66 20 70 56z" fill="#FFFFFF"/>
+  <path d="M80 146l20 26 20-26c-6-2-13-3-20-3s-14 1-20 3z" fill="#1450B4"/>
+  <path d="M70 152l30 48M130 152l-30 48" stroke="#D5DEE9" stroke-width="3"/>
+  <rect x="88" y="118" width="24" height="30" rx="10" fill="#B9825C"/>
+  <ellipse cx="100" cy="94" rx="31" ry="36" fill="#C99168"/>
+  <path d="M68 86c0-24 14-36 32-36s32 12 32 36c-6-8-16-14-32-14s-26 6-32 14z" fill="#1C1C22"/>
+  <rect x="80" y="91" width="17" height="13" rx="5" fill="none" stroke="#1C1C22" stroke-width="2.6"/>
+  <rect x="103" y="91" width="17" height="13" rx="5" fill="none" stroke="#1C1C22" stroke-width="2.6"/>
+  <path d="M97 97h6" stroke="#1C1C22" stroke-width="2.6"/>
+  <circle cx="88.5" cy="97.5" r="2.6" fill="#1C1C22"/><circle cx="111.5" cy="97.5" r="2.6" fill="#1C1C22"/>
+  <path d="M90 114c6 4 14 4 20 0" stroke="#7A4630" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <rect x="120" y="164" width="22" height="6" rx="3" fill="#2F80ED"/>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-label="Ilustración de un diente sano protegido, con calendario de citas y cepillo dental">
+  <defs>
+    <linearGradient id="blob" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#DCEBFF"/>
+      <stop offset="1" stop-color="#B9D6FB"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A94F2"/>
+      <stop offset="1" stop-color="#1450B4"/>
+    </linearGradient>
+    <linearGradient id="tooth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".7" stop-color="#EEF3FA"/>
+      <stop offset="1" stop-color="#CBD6E4"/>
+    </linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E9EEF5"/>
+      <stop offset="1" stop-color="#B8C4D3"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0B3D91" flood-opacity=".18"/>
+    </filter>
+    <filter id="sh2" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B3D91" flood-opacity=".16"/>
+    </filter>
+  </defs>
+
+  <!-- fondo -->
+  <path fill="url(#blob)" d="M262 40c86 0 168 46 196 128 28 81 2 164-58 222-61 59-152 98-238 72S38 352 36 266C34 180 80 98 150 62c34-17 72-22 112-22z"/>
+  <circle cx="260" cy="268" r="170" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="4 10" opacity=".9"/>
+  <circle cx="260" cy="268" r="132" fill="url(#ring)" opacity=".95"/>
+  <circle cx="260" cy="268" r="132" fill="none" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="10"/>
+
+  <!-- diente -->
+  <g filter="url(#sh)">
+    <path fill="url(#tooth)" d="M260 160c-26 0-39 11.5-55 11.5-15.7 0-27.3-5.2-36 6.4-15.7 21.7-8.4 60 5.8 88.2 10.4 20.9 13 47.6 18.3 71.7 4 18.9 9.3 35.4 22 35.4 15.7 0 17.1-26.1 21.5-45 3.8-15.7 9.9-28.7 23.4-28.7s19.6 13 23.4 28.7c4.4 18.9 5.8 45 21.5 45 12.7 0 18-16.5 22-35.4 5.3-24.1 7.9-50.8 18.3-71.7 14.2-28.2 21.5-66.5 5.8-88.2-8.7-11.6-20.3-6.4-36-6.4-16 0-29-11.5-55-11.5z"/>
+  </g>
+  <path d="M206 196c9-6 20-7 29-3" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M196 214c1-4 2-7 4-10" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"/>
+
+  <!-- escudo -->
+  <g transform="translate(296 286)" filter="url(#sh2)">
+    <path d="M38 0l38 14v26c0 25-16 44-38 52C16 84 0 65 0 40V14z" fill="#FFFFFF"/>
+    <path d="M38 9l29 11v20c0 19-12 34-29 41C21 74 9 59 9 40V20z" fill="#2F80ED"/>
+    <path d="M23 44l11 11 21-23" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- tarjeta calendario -->
+  <g transform="translate(36 120)" filter="url(#sh2)">
+    <rect width="132" height="118" rx="18" fill="#FFFFFF"/>
+    <rect width="132" height="34" rx="18" fill="#1E63C8"/>
+    <rect y="18" width="132" height="16" fill="#1E63C8"/>
+    <circle cx="34" cy="17" r="5" fill="#FFFFFF" opacity=".85"/>
+    <circle cx="98" cy="17" r="5" fill="#FFFFFF" opacity=".85"/>
+    <g fill="#DCE6F2">
+      <rect x="16" y="48" width="18" height="14" rx="4"/>
+      <rect x="42" y="48" width="18" height="14" rx="4"/>
+      <rect x="68" y="48" width="18" height="14" rx="4"/>
+      <rect x="94" y="48" width="18" height="14" rx="4"/>
+      <rect x="16" y="70" width="18" height="14" rx="4"/>
+      <rect x="68" y="70" width="18" height="14" rx="4"/>
+      <rect x="94" y="70" width="18" height="14" rx="4"/>
+      <rect x="16" y="92" width="18" height="14" rx="4"/>
+      <rect x="42" y="92" width="18" height="14" rx="4"/>
+    </g>
+    <rect x="42" y="70" width="18" height="14" rx="4" fill="#2F80ED"/>
+    <path d="M46 77l3 3 6-6" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+
+  <!-- cepillo -->
+  <g transform="translate(396 92) rotate(28)" filter="url(#sh2)">
+    <rect x="0" y="0" width="22" height="168" rx="11" fill="url(#silver)"/>
+    <rect x="0" y="110" width="22" height="58" rx="11" fill="#2F80ED"/>
+    <rect x="-2" y="-34" width="26" height="40" rx="8" fill="#FFFFFF"/>
+    <g stroke="#7FB6F9" stroke-width="3" stroke-linecap="round">
+      <path d="M4 -30v30"/><path d="M10 -30v30"/><path d="M16 -30v30"/><path d="M21 -30v30"/>
+    </g>
+  </g>
+
+  <!-- destellos -->
+  <g fill="#FFFFFF">
+    <path d="M356 168l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/>
+    <path d="M150 352l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/>
+  </g>
+  <g fill="#2F80ED">
+    <path d="M440 330l3.5 8.5 8.5 3.5-8.5 3.5-3.5 8.5-3.5-8.5-8.5-3.5 8.5-3.5z"/>
+    <circle cx="96" cy="300" r="7" opacity=".5"/>
+    <circle cx="468" cy="236" r="5" opacity=".5"/>
+    <circle cx="190" cy="74" r="6" opacity=".4"/>
+  </g>
+  <!-- burbujas -->
+  <g fill="none" stroke="#2F80ED" stroke-width="3" opacity=".35">
+    <circle cx="420" cy="430" r="14"/>
+    <circle cx="86" cy="420" r="10"/>
+  </g>
+</svg>
